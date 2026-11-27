@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e5007d">
-  <meta name="description" content="Oba Oba Variedades em Ananás, Tocantins: maquiagem, brinquedos, relógios, bonés, óculos, canecas, bolsas, mochilas, brincos, produtos de Natal e muito mais.">
+  <meta name="description" content="Oba Oba Variedades em Ananás, Tocantins: impressões coloridas e P&B, cópias, fotos, quadros personalizados e muito mais.">
   <meta property="og:title" content="Oba Oba Variedades — Ananás, TO">
-  <meta property="og:description" content="Uma loja cheia de variedades: beleza, brinquedos, acessórios, presentes e muitas outras novidades.">
+  <meta property="og:description" content="Impressão, cópias, fotos e muito mais. Fale com a Oba Oba pelo WhatsApp ou Instagram.">
   <title>Oba Oba Variedades | Ananás - TO</title>
   <style>
     :root {
@@ -102,11 +102,11 @@
     .section-head .eyebrow { justify-content: center; }
     h2 { margin: 0; font-size: clamp(29px, 4vw, 42px); letter-spacing: -1.2px; line-height: 1.08; }
     .section-copy { margin: 12px 0 0; color: var(--muted); }
-    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .product { min-height: 156px; padding: 23px; border: 1px solid #f5c9df; border-radius: 20px; background: #fff; box-shadow: 0 8px 22px rgba(103, 13, 64, .05); }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .service { min-height: 156px; padding: 23px; border: 1px solid #f5c9df; border-radius: 20px; background: #fff; box-shadow: 0 8px 22px rgba(103, 13, 64, .05); }
     .service-mark { width: 42px; height: 42px; display: grid; place-items: center; margin-bottom: 15px; border-radius: 14px; color: var(--pink-dark); background: var(--pink-soft); font-size: 20px; font-weight: 900; }
-    .product h3 { margin: 0 0 7px; font-size: 18px; }
-    .product p { margin: 0; color: var(--muted); font-size: 14px; }
+    .service h3 { margin: 0 0 7px; font-size: 18px; }
+    .service p { margin: 0; color: var(--muted); font-size: 14px; }
     .contact { padding-bottom: 58px; }
     .contact-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: clamp(24px, 5vw, 42px); border-radius: var(--radius); background: #fff; border: 1px solid #f4c4dd; box-shadow: var(--shadow); }
     .contact-panel h2 { margin-bottom: 12px; }
@@ -124,7 +124,7 @@
       .hero { padding-top: 10px; }
       .hero-card { grid-template-columns: 1fr; gap: 25px; padding: 30px 24px; }
       .hero-stamp { min-height: 210px; transform: none; }
-      .product-grid { grid-template-columns: 1fr 1fr; }
+      .services { grid-template-columns: 1fr 1fr; }
       .contact-panel { grid-template-columns: 1fr; }
     }
     @media (max-width: 480px) {
@@ -134,7 +134,7 @@
       .brand-main { font-size: 22px; }
       h1 { letter-spacing: -2px; }
       .actions .button { width: 100%; }
-      .product-grid { grid-template-columns: 1fr; }
+      .services { grid-template-columns: 1fr; }
       section { padding: 32px 0; }
       .contact-actions .button { width: 100%; }
     }
@@ -157,11 +157,11 @@
     <section class="hero" id="inicio">
       <div class="wrap hero-card">
         <div>
-          <p class="eyebrow">Uma loja cheia de boas surpresas</p>
-          <h1>Tem de tudo<br><span class="highlight">um pouco!</span></h1>
-          <p class="intro">Maquiagem, brinquedos, relógios, bonés, óculos, produtos de Natal, canecas, bolsas, mochilas, brincos e muitas outras coisas. Venha conhecer a Oba Oba Variedades em Ananás!</p>
+          <p class="eyebrow">Qualidade e praticidade em um só lugar</p>
+          <h1>Impressão<br>e muito <span class="highlight">mais!</span></h1>
+          <p class="intro">Na Oba Oba Variedades você encontra serviços de impressão, cópias, fotos e muito mais. Estamos em Ananás, Tocantins — vai ser um prazer atender você!</p>
           <div class="actions">
-            <a class="button button-primary" href="https://wa.me/5563992958901?text=Oi%2C%20Oba%20Oba!%20Quero%20saber%20quais%20produtos%20voc%C3%AAs%20t%C3%AAm%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer" aria-label="Chamar a Oba Oba no WhatsApp">
+            <a class="button button-primary" href="https://wa.me/5563992958901?text=Ol%C3%A1%2C%20Oba%20Oba!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener noreferrer" aria-label="Chamar a Oba Oba no WhatsApp">
               <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.8a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.5c.2-.5.5-.5.8-.5h.4c.2 0 .3.1.4.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.4.7c.2.1.3.2.3.4 0 .3-.2 1.1-.6 1.4-.4.4-1 .5-1.6.4-1-.2-2.3-.8-3.5-1.9-1.2-1.1-2-2.5-2.2-3.4-.2-.8.2-1.5.7-1.9Z" fill="currentColor"/></svg>
               Pedir informações
             </a>
@@ -171,54 +171,39 @@
             </a>
           </div>
         </div>
-        <div class="hero-stamp" aria-label="Oba Oba Variedades, uma loja cheia de variedades">
+        <div class="hero-stamp" aria-label="Oba Oba Variedades, impressão e muito mais">
           <div class="stamp-inner">
             <div class="stamp-spark" aria-hidden="true">✦</div>
             <p class="stamp-big">Oba Oba</p>
             <p class="stamp-label">VARIEDADES</p>
-            <p class="stamp-note">Variedade para todo mundo,<br>aqui pertinho de você!</p>
+            <p class="stamp-note">Tudo isso e muito mais,<br>aqui pertinho de você!</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="variedades">
+    <section id="servicos">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Um pouquinho do que você encontra</p>
-          <h2>Tem muita coisa esperando por você</h2>
-          <p class="section-copy">Essas são só algumas das variedades da loja. Passe para conhecer ou chame a gente para consultar as novidades.</p>
+          <p class="eyebrow">O que fazemos</p>
+          <h2>Seu dia fica mais fácil por aqui</h2>
+          <p class="section-copy">Precisa imprimir, copiar ou preparar uma lembrança especial? Conte com a gente.</p>
         </div>
-        <div class="product-grid">
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">✦</div>
-            <h3>Beleza e acessórios</h3>
-            <p>Maquiagens, brincos, óculos, relógios e bonés.</p>
+        <div class="services">
+          <article class="service">
+            <div class="service-mark" aria-hidden="true">▣</div>
+            <h3>Impressões e cópias</h3>
+            <p>Impressões coloridas e em preto e branco, além de cópias para o seu dia a dia.</p>
           </article>
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">▱</div>
-            <h3>Bolsas e mochilas</h3>
-            <p>Modelos variados para diferentes momentos do dia a dia.</p>
+          <article class="service">
+            <div class="service-mark" aria-hidden="true">▧</div>
+            <h3>Fotos do seu jeito</h3>
+            <p>Revelação de fotos, foto 3×4 e outros tamanhos para guardar momentos especiais.</p>
           </article>
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">♧</div>
-            <h3>Brinquedos</h3>
-            <p>Brinquedos para presentear e fazer a alegria da criançada.</p>
-          </article>
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">☕</div>
-            <h3>Canecas e presentes</h3>
-            <p>Canecas e muitas outras ideias para presentear alguém especial.</p>
-          </article>
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">❄</div>
-            <h3>Produtos de Natal</h3>
-            <p>Artigos natalinos para deixar a época ainda mais especial.</p>
-          </article>
-          <article class="product">
-            <div class="service-mark" aria-hidden="true">＋</div>
-            <h3>E muito mais!</h3>
-            <p>A Oba Oba é cheia de variedades e novidades. Vem descobrir!</p>
+          <article class="service">
+            <div class="service-mark" aria-hidden="true">♡</div>
+            <h3>Quadros personalizados</h3>
+            <p>Uma forma especial de decorar, presentear e deixar suas memórias à vista.</p>
           </article>
         </div>
       </div>
@@ -229,9 +214,9 @@
         <div>
           <p class="eyebrow">Estamos pertinho</p>
           <h2>Venha conferir!</h2>
-          <p>Quer saber se temos um produto, cor ou modelo disponível? Chame a gente pelo WhatsApp ou venha visitar a loja.</p>
+          <p>Ficou com alguma dúvida sobre um serviço? Chame a gente para consultar valores, tamanhos e disponibilidade.</p>
           <div class="contact-actions">
-            <a class="button button-primary" href="https://wa.me/5563992958901?text=Oi%2C%20Oba%20Oba!%20Quero%20saber%20quais%20produtos%20voc%C3%AAs%20t%C3%AAm%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+            <a class="button button-primary" href="https://wa.me/5563992958901?text=Ol%C3%A1%2C%20Oba%20Oba!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
             <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Betel%2C%20306%2C%20Anan%C3%A1s%2C%20TO%2C%2077890-000" target="_blank" rel="noopener noreferrer">Como chegar</a>
           </div>
         </div>
